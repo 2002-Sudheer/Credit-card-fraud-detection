@@ -1,0 +1,48 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Marriott International Data Breach (2018)</title>
+    <link rel="stylesheet" href="{{url_for('static', filename="cases.css")}}">
+</head>
+<body>
+
+    <header>
+        <h1>The Marriott International Data Breach (2018)</h1>
+    </header>
+
+    <div class="case-study-detail">
+        <h3>Overview</h3>
+        <p>In 2018, Marriott International disclosed a massive data breach affecting approximately 500 million guests. The breach was traced back to its Starwood reservation system, where unauthorized access had been ongoing since 2014. Attackers managed to infiltrate the network, steal sensitive data, and remain undetected for years.</p>
+
+        <h3>Attack Method</h3>
+        <p>The hackers gained access through a vulnerability in Starwood's database. They installed malware that allowed them to exfiltrate guest information, including names, passport numbers, phone numbers, email addresses, and encrypted credit card details. Over time, they extracted millions of records without triggering security alarms.</p>
+
+        <h3>Impact</h3>
+        <p>The breach had severe consequences for both Marriott and its customers. Personal and financial details of guests were compromised, leading to potential identity theft and fraud. Marriott faced regulatory fines exceeding $100 million, class-action lawsuits, and a significant loss of customer trust.</p>
+
+        <h3>Lessons Learned</h3>
+        <p>1. Implement strong encryption and regularly update security protocols.<br>
+           2. Continuously monitor systems for suspicious activity.<br>
+           3. Conduct thorough audits of third-party vendors and acquired systems.<br>
+           4. Improve incident response strategies to detect and mitigate threats earlier.
+        </p>
+
+        <h3>Prevention Measures</h3>
+        <p>Following the breach, Marriott decommissioned the vulnerable Starwood system and migrated data to a more secure platform. The company also enhanced security monitoring, introduced multi-factor authentication (MFA) for internal systems, and collaborated with cybersecurity experts to strengthen defenses.</p>
+
+        <h3>Regulatory and Industry Response</h3>
+        <p>In response to the breach, regulatory bodies imposed fines and tightened data protection regulations. The incident served as a wake-up call for the hospitality industry, prompting stricter cybersecurity measures and increased investment in fraud detection technologies.</p>
+
+        <a href="{{url_for("learnmore")}}">Back to Case Studies</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 FraudShield. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

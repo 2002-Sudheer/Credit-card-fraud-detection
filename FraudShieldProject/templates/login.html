@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="login-container">
+        <h1>Login</h1>
+        <p>Welcome back! Please login to your account.</p>
+
+        <!-- 🔧 Fixed: Missing quote in form action -->
+        <form action="{{ url_for('auth.login') }}" method="post">
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" class="btn-login">Login</button>
+        </form>
+
+        <div class="links">
+            <!-- 🔧 Fixed: Correct route name and removed space -->
+            <a href="{{ url_for('auth.reset_password') }}">Forgot Password?</a> |
+            <a href="{{ url_for('auth.signup') }}">Sign Up</a>
+        </div>
+    </div>
+
+</body>
+</html>
+

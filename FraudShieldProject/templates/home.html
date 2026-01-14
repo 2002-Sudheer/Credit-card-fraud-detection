@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Fraud Detection</title>
+    <link rel="stylesheet" href="{{url_for('static', filename="homestyle.css")}}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FraudShield</div>
+            <ul>
+                <li><a href="{{url_for("home")}}" class="active">Home</a></li>
+                <li><a href="{{url_for("about")}}">About</a></li>
+                <li><a href="{{url_for("learnmore")}}">Learn More</a></li>
+                <li><a href="{{url_for('auth.login')}}">Login</a></li>
+                <li><a href="{{url_for('auth.signup')}}">Sign Up</a></li>
+                <li><a href="{{url_for("contactus")}}">Contact Us</a></li>
+                <li><a href="{{url_for("faq")}}">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Fraud Shield</h1>
+            <p>Protect your transactions with our advanced fraud detection system powered by machine learning.</p>
+            <button class="cta-button" onclick="window.location.href='{{url_for("auth.signup")}}'">Get Started</button>
+
+        </div>
+    </section>
+
+</body>
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-about">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>FraudShield</h3>
+                </div>
+                <p>Advanced credit card fraud detection powered by machine learning to safeguard your transactions and identity.</p>
+                <div class="social-links">
+                    <a href=""><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.w3schools.com/python/pandas/default.asp"><i class="fab fa-linkedin"></i></a>
+                    <a href=""><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Learn</h4>
+                <ul>
+                    <li><a href="{{url_for("fraudtypes")}}">Fraud Types</a></li>
+                    <li><a href="{{url_for("detectiontechniques")}}">Detection Techniques</a></li>
+                    <li><a href="{{url_for("preventiontips")}}">Prevention Tips</a></li>
+                    <li><a href="{{url_for("quiz")}}">Fraud Quiz</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="{{url_for("casestudies")}}">Case Studies</a></li>
+                    <li><a href="{{url_for("faq")}}">FAQ</a></li>
+                    <li><a href="{{url_for("user_guide")}}">User Guide</a></li>
+                    <li><a href="{{url_for("support")}}">Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="{{url_for("about")}}">About Us</a></li>
+                    <li><a href="{{url_for("contactus")}}">Contact Us</a></li>
+                    <li><a href="{{url_for("privacy")}}">Privacy Policy</a></li>
+                    <li><a href="{{url_for("termsofuse")}}">Terms of Use</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 FraudShield. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+</html>
+

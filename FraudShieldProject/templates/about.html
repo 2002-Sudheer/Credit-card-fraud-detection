@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about our AI-powered credit card fraud detection system and how it prevents fraudulent transactions in real-time.">
+    <title>About - FraudShield</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='aboutstyle.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        
+        <nav>
+            <h2>Fraud Detection</h2>
+            <ul>
+                <li><a href="{{url_for("home")}}">Home</a></li>
+                <li><a href="{{url_for("about")}}" class="active">About</a></li>
+                <li><a href="{{url_for("learnmore")}}">Learn More</a></li>
+                <li><a href="{{url_for("auth.login")}}">Login</a></li>
+                <li><a href="{{url_for("auth.signup")}}">Sign Up</a></li>
+                <li><a href="{{url_for("contactus")}}">Contact Us</a></li>
+                <li><a href="{{url_for("faq")}}">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>About Our Fraud Detection System</h1>
+            <p>
+                Our AI-powered fraud detection system leverages <strong>machine learning</strong> to identify and prevent fraudulent transactions instantly.
+                With real-time monitoring and adaptive intelligence, our solution ensures <strong>secure, seamless, and hassle-free transactions</strong>.
+            </p>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Advanced Security</h3>
+            <p>Real-time fraud detection using AI-driven analytics.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-brain"></i>
+            <h3>Machine Learning</h3>
+            <p>Continuously evolving model for high accuracy.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-lock"></i>
+            <h3>Safe Transactions</h3>
+            <p>Enhanced data encryption and protection.</p>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h2>How Our Machine Learning Model Works</h2>
+        <div class="steps">
+            <div class="step">
+                <span>1</span>
+                <p>Collects transaction details such as amount, location, and time.</p>
+            </div>
+            <div class="step">
+                <span>2</span>
+                <p>Trains using real-world fraud and non-fraud data.</p>
+            </div>
+            <div class="step">
+                <span>3</span>
+                <p>Analyzes patterns to detect unusual behavior.</p>
+            </div>
+            <div class="step">
+                <span>4</span>
+                <p>Flags suspicious transactions for further verification.</p>
+            </div>
+        </div>
+    </section>
+    <section class="features-section">
+        <div class="section-header">
+            <h2>Why FraudShield Stands Out</h2>
+            <p class="section-subtitle">Cutting-edge technology designed to keep your transactions secure</p>
+        </div>
+        <div class="features-grid">
+            <article class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Real-Time Protection</h3>
+                <p>Our system analyzes transactions as they happen, blocking fraud before it occurs with 99.7% accuracy.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Adaptive AI</h3>
+                <p>Continuously learns from new fraud patterns to stay ahead of emerging threats.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Comprehensive Analytics</h3>
+                <p>Detailed reports and insights into your transaction patterns and security status.</p>
+            </article>
+        </div>
+    </section>
+    <section class="how-it-works-section">
+        <div class="section-header">
+            <h2>How FraudShield Protects You</h2>
+            <p class="section-subtitle">A simple three-step process to secure your transactions</p>
+        </div>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Connect Your Account</h3>
+                <p>Securely link your credit card or banking information to our protected system.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Real-Time Monitoring</h3>
+                <p>Our AI analyzes every transaction as it happens, checking for suspicious patterns.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Instant Protection</h3>
+                <p>Get immediate alerts and automatic blocking of fraudulent transactions.</p>
+            </div>
+        </div>
+    </section>
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Trusted by Businesses Worldwide</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"SecurePay reduced our chargebacks by 92% in the first three months. The system caught fraud attempts we would have never noticed."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="D:/Nafeesa/Nafeesa Files/demo files/image/logo.jpg" alt="Sarah Johnson">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <p>CEO, Global Retail Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The real-time alerts have saved us thousands in fraudulent transactions. Integration was seamless with our e-commerce platform."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="D:/Nafeesa/Nafeesa Files/demo files/image/logo.jpg" alt="Michael Chen">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>CTO, TechGadgets</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As a small business, we couldn't afford to lose money to fraud. SecurePay gave us enterprise-level protection at an affordable price."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="D:/Nafeesa/Nafeesa Files/demo files/image/logo.jpg" alt="Emma Rodriguez">
+                        <div>
+                            <h4>Emma Rodriguez</h4>
+                            <p>Owner, Boutique Fashion</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="benefits">
+        <h2>Why Choose FraudShield?</h2>
+        <ul>
+            <li>✔️ AI-powered fraud prevention with high accuracy.</li>
+            <li>✔️ Real-time transaction monitoring and alerts.</li>
+            <li>✔️ Adaptive learning to tackle evolving fraud techniques.</li>
+            <li>✔️ User-friendly interface for seamless experience.</li>
+        </ul>
+    </section>
+    <footer>
+    <section class="cta">
+        <h2>Stay Protected Against Fraud!</h2>
+        <p>Join us today to safeguard your transactions with our cutting-edge AI technology.</p>
+        <a href="{{ url_for('auth.signup') }}" class="btn">Get Started</a>
+
+    </section>
+    
+
+   
+        <p>&copy; 2025 FraudShield. All rights reserved.</p>
+    </footer>
+</body>
+</html>

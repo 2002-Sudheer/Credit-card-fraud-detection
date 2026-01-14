@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Banking Transaction Fraud Case Study</title>
+  <link rel="stylesheet" href="{{url_for('static', filename="allfraud.css")}}">
+</head>
+<body>
+
+  <header>
+    <h1>Banking Transaction Fraud</h1>
+    <p>AI-powered detection of fraudulent transactions in banking systems</p>
+  </header>
+
+  <main class="case-detail">
+    <article>
+      <h2>Background</h2>
+      <p>With the rise of digital banking, financial institutions face an increasing number of fraudulent activities including unauthorized wire transfers, account takeovers, and phishing attacks.</p>
+
+      <h2>Objective</h2>
+      <p>The objective was to develop a real-time fraud detection system to flag unusual transaction behavior, reduce false positives, and protect customer accounts.</p>
+
+      <h2>Solution</h2>
+      <p>The bank deployed a deep learning model (LSTM) that analyzed transaction sequences over time, combined with anomaly detection based on customer spending patterns and geo-location mismatches.</p>
+
+      <h2>Results</h2>
+      <ul>
+        <li>✅ Detected 95% of fraudulent transactions</li>
+        <li>✅ Reduced false alarms by 50%</li>
+        <li>✅ System latency under 500ms</li>
+        <li>✅ Better customer experience with fewer verification delays</li>
+      </ul>
+
+      <h2>Technologies Used</h2>
+      <p>TensorFlow, Python, LSTM networks, REST API, and integration with banking transaction systems and alert mechanisms.</p>
+
+      <h2>Conclusion</h2>
+      <p>Integrating AI into banking transaction monitoring proved highly effective. The model continuously learns and adapts to new fraud patterns, helping the bank stay ahead of evolving threats.</p>
+
+      <a href="{{ url_for('casestudies') }}" class="cta-button">← Back to Case Studies</a>
+
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2025 Credit Card Fraud Detection. All rights reserved.
+  </footer>
+
+</body>
+</html>

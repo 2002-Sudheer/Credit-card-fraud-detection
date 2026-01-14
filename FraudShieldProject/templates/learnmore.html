@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Fraud Detection</title>
+    <link rel="stylesheet" href="{{url_for('static', filename="learnmore.css")}}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    
+    <!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="#" class="openModal" data-modal="modalWhatIs">What is Fraud Detection?</a></li>
+        <li><a href="#" class="openModal" data-modal="modalHowItWorks">How It Works</a></li>
+        <li><a href="#" class="openModal" data-modal="modalFraudMethods">Fraudster Methods</a></li>
+        <li><a href="#" class="openModal" data-modal="modalDetection">Detection Methods</a></li>
+        <li><a href="#" class="openModal" data-modal="modalSeon">SEON's Approach</a></li>
+    </ul>
+</nav>
+
+<!-- Modals -->
+<div id="modalWhatIs" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>What Is Credit Card Fraud Detection?</h2>
+        <p>Credit card fraud detection is the process of identifying and preventing unauthorized or fraudulent transactions using various techniques, including machine learning, transaction monitoring, and behavioral analysis. It helps financial institutions and businesses protect users from fraudulent activities, ensuring secure transactionsCredit card fraud detection involves strategies and technologies to prevent unauthorized transactions. Methods include Multi-Factor Authentication (MFA), 3D Secure (3DS), biometric verification, and OTPs.</p>
+    </div>
+</div>
+<div id="modalHowItWorks" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>How Does Credit Card Fraud Detection Work?</h2>
+        <p>Financial institutions use machine learning, transaction monitoring, and risk scoring to identify suspicious behavior, such as large foreign purchases or rapid multiple transactions.</p>
+        
+        <!-- Button to navigate to detection.html -->
+       <a href="{{ url_for('detectionwork') }}" class="btn">Learn More</a>
+
+    </div>
+</div>
+
+
+<div id="modalFraudMethods" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>How Do Fraudsters Get Credit Card Numbers?</h2>
+        <p>Fraudsters use various techniques such as phishing, skimming, malware, and account takeovers to obtain card details.</p>
+        <p>
+            <li><strong>Phishing-</strong>
+                Fraudsters send fake emails, SMS, or websites posing as legitimate entities.
+
+They trick users into providing sensitive information like card details or login credentials.</li><br>
+           <li><strong>Skimming-</strong>
+    Criminals install small devices on ATMs or POS terminals to steal card data.
+   
+When a card is swiped, the skimmer records its details, which fraudsters later use.</li><br>
+<li><strong>Malware Attacks</strong>
+    Malicious software is installed on a victim’s device to steal financial information.
+
+Keyloggers record every keystroke, including card details entered on websites.</li><br>
+<li><strong>Account Takeovers</strong>
+    Fraudsters gain access to a victim’s e-commerce account.
+They reset passwords and change contact details to lock the real owner out.</li><br>
+        </p>
+    </div>
+</div>
+
+<div id="modalDetection" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>How to Detect Credit Card Fraud</h2>
+        <p>Detection methods include risk scoring, IP analysis, digital footprint verification, and velocity checks to flag suspicious activity.</p>
+        <p>
+            <li><strong>Risk Scoring-</strong>
+
+                Assigns a score to transactions based on predefined risk factors.
+                
+                Higher scores indicate potentially fraudulent activity. </li><br>
+                <li> <strong>IP Analysis-</strong>
+
+                  
+                    
+                    Flags VPNs, proxies, and unusual geolocations.
+                    
+                    Detects inconsistencies between IP location and billing/shipping addresses.</li><br> 
+                    <li><strong>Digital Footprint Verification-</strong>
+
+                        Analyzes online presence using email, phone, and social media data.
+                        
+                        Verifies if a user is legitimate or a fraudster using fake accounts.
+                        
+                        Helps businesses confirm customer authenticity without intrusive verification.</li><br>
+                        <li><strong>Velocity Checks-</strong>
+
+                            Tracks the frequency of user actions over a short time.
+                            
+                            Flags rapid transactions, multiple login attempts, or repeated card usage.
+                            
+                            Prevents bot attacks and credential stuffing.</li><br>
+        </p>
+    </div>
+</div>
+
+<div id="modalSeon" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>How SEON Detects Credit Card Fraud</h2>
+        <p>SEON provides solutions like card BIN lookup, IP analysis, and digital footprint verification to help businesses reduce fraud risks and improve transaction security.</p>
+        <p>Key Features of SEON:
+            <li> Machine Learning Algorithms - Analyzes transaction patterns to detect suspicious activities.</li><br>
+        
+                <li>Device Fingerprinting -Tracks devices to prevent account takeovers and multiple fraud attempts.</li><br>
+        
+                    <li>IP & Location Analysis -Identifies fraudsters based on location inconsistencies.</li><br>
+        
+                        <li> Email & Phone Lookup - Verifies email and phone numbers to detect fake identities.</li><br>
+        
+                            <li>Transaction Monitoring - Tracks and flags suspicious transactions in real-time.</li><br>
+    </p>
+    </div>
+</div>
+
+    
+<div class="content">
+    <h2 class="page-heading">Understanding Credit Card Fraud</h2>
+    <p>
+        Credit card fraud occurs when someone uses your card details without authorization to make purchases or withdraw money. 
+        Fraudsters use different methods like phishing, skimming, and data breaches to steal cardholder information.
+    </p>
+
+    <h3 class="section-heading">Common Types of Credit Card Fraud</h3>
+    <ul class="info-list">
+        <li>  Card-Not-Present (CNP) Fraud – Online or phone-based fraud using stolen card details.</li>
+            <li> Lost or Stolen Card Fraud – Using a lost or stolen card for unauthorized purchases.</li>
+                <li> Counterfeit Card Fraud – Cloning a physical card using skimming techniques.</li>
+                    <li> Account Takeover Fraud – Criminals gain access to a user's account and make unauthorized changes.</li>
+                        <li> Chargeback Fraud – When a legitimate transaction is falsely disputed to get a refund.</li>
+    </ul>
+
+    <h3 class="section-heading">How to Protect Yourself from Fraud?</h3>
+    <ol class="info-list">
+        <li> Never share your card details or OTP with anyone.</li>
+        <li> Use strong passwords and enable two-factor authentication.</li>
+        <li> Regularly check your transaction history for suspicious activity.</li>
+        <li> Avoid clicking on suspicious links in emails and messages.</li>
+        <li> Use secure websites for online transactions (Look for <strong>https://</strong> in the URL).</li>
+    </ol>
+
+    <h3 class="section-heading">How Machine Learning Helps in Credit Card Fraud Detection</h3>
+    <p>
+        The digital payments market is growing rapidly, leading to increased risks of fraud. Machine learning (ML) is playing a crucial role in improving fraud detection by analyzing transaction patterns and preventing abnormal transactions.
+    </p>
+    <p>
+        ML-based fraud detection solutions can track patterns and identify fraudulent activities in real-time. This helps financial institutions and banks mitigate risks and protect their customers from potential fraud.
+    </p>
+
+    <h3 class="section-heading">Common Credit Card Fraud Techniques</h3>
+    <ul class="info-list">
+        <li> Creating counterfeit credit cards using legitimate card information.</li>
+        <li> Opening new credit card accounts under someone else's name.</li>
+        <li> Stealing an existing credit card holder's account.</li>
+        <li> Skimming credit cards at ATMs or POS machines.</li>
+        <li> Manipulating customers into making multiple payments for the same transaction.</li>
+        <li> Committing card-not-present (CNP) fraud through online transactions.</li>
+        <li> Taking over accounts via phishing and deceptive text messages.</li>
+    </ul>
+
+    <h3 class="section-heading">How Machine Learning Detects Fraud?</h3>
+    <p>
+        Machine learning models analyze vast amounts of transaction data to recognize fraudulent activities. The key steps include:
+    </p>
+    <ul class="info-list">
+        <li>🧠 <strong>Classification Models:</strong> Algorithms like logistic regression, random forests, and deep neural networks help classify transactions as genuine or fraudulent.</li>
+        <li>⚡ <strong>Credit Card Profiling:</strong> Identifies unusual spending behavior by profiling each cardholder’s transaction patterns.</li>
+        <li>📊 <strong>Outlier Detection:</strong> Detects anomalies in transaction data that deviate from regular spending habits.</li>
+    </ul>
+
+    <h3 class="section-heading">Benefits of Machine Learning in Fraud Detection</h3>
+    <ul class="info-list">
+        <li>🚀 <strong>Faster Detection:</strong> ML quickly identifies abnormal activities in real time.</li>
+        <li>🎯 <strong>Higher Accuracy:</strong> Reduces false positives and ensures legitimate transactions aren't blocked.</li>
+        <li>📈 <strong>Improved Efficiency:</strong> ML can process vast amounts of transaction data efficiently.</li>
+    </ul>
+</div>
+<div class="case-study">
+    <h3>Case 1: The Credit Card Data Breach</h3>
+    <p>In 2019, a major retail company suffered a data breach, exposing millions of credit card details...</p>
+    <a href="{{ url_for('full_case') }}">Read More</a>
+</div>
+
+<div class="case-study">
+    <h3>Case 2: The Phishing Email Scam</h3>
+    <p>A bank employee unknowingly shared login credentials, allowing hackers to steal funds...</p>
+   <a href="{{ url_for('full_case2') }}">Read More</a>
+</div>
+<div class="case-study">
+    <h3>Case 3: The Marriott International Data Breach (2018)</h3>
+    <p>A breach in the hotel chain’s reservation system exposed credit card and passport details of 500 million guests.</p>
+    <a href="{{ url_for('full_case3') }}">Read More</a>
+</div>
+<div class ="quiz-button">
+    <a href="{{ url_for('quiz') }}" class="btn">
+    <h1>Take the Fraud Awareness Quiz</h1>
+</a>
+</div>
+
+    <footer>
+        <p>&copy; 2025 FraudShield. All Rights Reserved.</p>
+    </footer>
+   <script src="{{ url_for('static', filename='learnmore.js') }}"></script>
+
+
+</body>
+</html>

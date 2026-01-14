@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Credit Card Fraud Detection</h1>
+        <p>Your Model Predicted: 
+            <strong>
+                {% if prediction == "Fraudulent" %}
+                    Fraud Predicted
+                {% elif prediction == "Not Fraudulent" %}
+                    No Fraud
+                {% else %}
+                    Unknown
+                {% endif %}
+            </strong>
+        </p>
+        <a href="{{ url_for('ml.input_form') }}">Try again</a>
+        <a href="{{ url_for('auth.logout') }}">Logout</a>
+    </div>
+</body>
+</html>
+

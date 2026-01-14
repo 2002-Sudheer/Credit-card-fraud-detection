@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FraudShield</title>
+    <link rel="stylesheet" href="{{url_for('static', filename="contactus.css")}}"> 
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>FRAUDSHIELD</h1>
+            <ul>
+                <li><a href="{{url_for("home")}}">Home</a></li>
+                <li><a href="{{url_for("about")}}">About</a></li>
+                <li><a href="{{url_for("learnmore")}}">Learn More</a></li>
+                <li><a href="{{url_for("auth.login")}}">Login</a></li>
+                <li><a href="{{url_for("auth.signup")}}">Sign Up</a></li>
+                <li><a href="{{url_for("contactus")}}" class="active">Contact Us</a></li>
+                <li><a href="{{url_for("faq")}}">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="overlay">
+            <div class="content">
+                <h2>Get in Touch</h2>
+                <p>Feel free to reach out to us with any questions or concerns.</p>
+                <form>
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+<!-- Add to home.html, about.html, contact.html etc. -->
+<!-- Just before </body> -->
+<script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/YOUR_WIDGET_ID/default';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <footer>
+        <p>&copy; 2025 FraudShield. All Rights Reserved.</p>
+    </footer>
+    </body> 
+</html>

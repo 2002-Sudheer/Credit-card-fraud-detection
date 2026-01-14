@@ -1,0 +1,98 @@
+
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f0f4f8;
+    color: #2e3a59;
+    line-height: 1.7;
+    padding: 2rem;
+  }
+  
+  /* Container */
+  .privacy-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+  }
+  
+  /* Card */
+  .privacy-card {
+    max-width: 900px;
+    background: #ffffff;
+    padding: 3rem;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+  }
+  
+  /* Headings */
+  h1 {
+    font-size: 2.4rem;
+    color: #1a1f36;
+    margin-bottom: 0.5rem;
+  }
+  
+  .updated {
+    font-size: 0.9rem;
+    color: #6c7a99;
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    margin-top: 2rem;
+    font-size: 1.4rem;
+    color: #1a2d57;
+  }
+  
+  /* Paragraphs & Lists */
+  p {
+    margin: 1rem 0;
+    font-size: 1.05rem;
+  }
+  
+  ul {
+    margin: 1rem 0 1.5rem 1.5rem;
+  }
+  
+  ul li {
+    margin-bottom: 0.7rem;
+    font-size: 1.05rem;
+    color: #34476b;
+  }
+  
+  strong {
+    color: #1a2d57;
+  }
+  
+  /* Links */
+  a {
+    color: #3b6ff5;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .privacy-card {
+      padding: 2rem;
+    }
+  
+    h1 {
+      font-size: 2rem;
+    }
+  
+    h2 {
+      font-size: 1.2rem;
+    }
+  }
+  

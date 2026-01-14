@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - FraudShield Credit Card Protection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{url_for('static', filename="faq.css")}}">
+</head>
+<body>
+    <header class="faq-header">
+        <div class="container">
+            <h1>Frequently Asked Questions</h1>
+            <p>Find answers to common questions about credit card fraud protection</p>
+        </div>
+    </header>
+
+    <main class="faq-main">
+        <div class="container">
+            <div class="faq-search">
+                <input type="text" placeholder="Search FAQs..." id="faqSearch">
+                <i class="fas fa-search"></i>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is credit card fraud?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Credit card fraud is the unauthorized use of someone's credit card information to make purchases or withdraw funds. It can occur through various methods including stolen physical cards, compromised card numbers, or digital theft.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How can I protect myself from fraud?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can protect yourself by:</p>
+                        <ul>
+                            <li>Enabling multi-factor authentication on all accounts</li>
+                            <li>Monitoring transactions regularly through banking apps</li>
+                            <li>Using virtual card numbers for online purchases</li>
+                            <li>Avoiding sharing card details on unsecured websites</li>
+                            <li>Setting up transaction alerts</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What should I do if my card is compromised?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <ol>
+                            <li>Immediately contact your bank's 24/7 fraud hotline</li>
+                            <li>Freeze or cancel the compromised card</li>
+                            <li>Dispute any unauthorized transactions</li>
+                            <li>Change passwords for any accounts linked to the card</li>
+                            <li>Monitor your credit report for suspicious activity</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Additional FAQ items would follow the same pattern -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do fraudsters get credit card information?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Common methods include:</p>
+                        <ul>
+                            <li>Phishing scams (fake emails/texts)</li>
+                            <li>Data breaches at retailers</li>
+                            <li>Skimming devices on ATMs or gas pumps</li>
+                            <li>Malware on compromised devices</li>
+                            <li>Shoulder surfing in public places</li>
+                            <li>Dark web marketplaces selling stolen data</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is a skimming device?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A skimming device is a small, illegal gadget that thieves install on legitimate card readers (like ATMs, gas pumps, or POS terminals) to secretly capture and store card information when customers swipe or insert their cards. Modern skimmers can also record PIN entries.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is multi-factor authentication (MFA)?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>MFA requires multiple forms of verification, like a password and a one-time code, to enhance security.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How often should I check my credit card statements?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>At least once a week to catch fraudulent transactions early.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What should I do if I receive a phishing email?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Do not click on any links. Report it to your bank and delete the email.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do banks detect fraudulent transactions?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Banks use AI-based fraud detection, analyze spending patterns, and track location-based activity.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is a chargeback?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A chargeback is when a bank reverses a fraudulent transaction and refunds the customer.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can fraud occur even if I don’t use my card?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, fraudsters can obtain card details from data breaches or dark web leaks.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I report credit card fraud?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Call your bank immediately, report unauthorized transactions, and request a card replacement.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I get my money back after fraud?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Under federal law (Regulation E), if you report the fraud within 60 days of receiving your statement, your maximum liability is $50. Most banks offer $0 liability protection if you report promptly. The bank typically has 10 business days to investigate (up to 45 days in some cases) and must provisionally credit your account within this period if they believe fraud occurred.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="faq-footer">
+        <div class="container">
+            <p>Need more help? Contact our <a href="support.html">support team</a> 24/7</p>
+        </div>
+    </footer>
+
+ <script src="{{ url_for('static', filename='faq.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Healthcare Billing Fraud</title>
+  <link rel="stylesheet" href="{{url_for('static', filename="allfraud.css")}}" />
+</head>
+<body>
+
+  <header>
+    <h1>Healthcare Billing Fraud</h1>
+    <p>Detecting fraudulent healthcare claims using AI and anomaly detection</p>
+  </header>
+
+  <main class="case-detail">
+    <article>
+      <h2>Background</h2>
+      <p>Healthcare billing fraud includes submitting false claims, overbilling, or billing for services not rendered, leading to significant financial losses.</p>
+
+      <h2>Objective</h2>
+      <p>To detect suspicious billing patterns, minimize fraudulent claims, and assist insurers in faster verification using intelligent algorithms.</p>
+
+      <h2>Solution</h2>
+      <p>Using a machine learning pipeline, patterns in historical claim data, patient history, and treatment codes were analyzed to flag anomalies and irregularities.</p>
+
+      <h2>Results</h2>
+      <ul>
+        <li>✅ Identified 88% of high-risk billing activities</li>
+        <li>✅ Flagged over $3.5 million in false claims</li>
+        <li>✅ Enabled 72% faster claim verification process</li>
+        <li>✅ Improved insurer-hospital transparency</li>
+      </ul>
+
+      <h2>Technologies Used</h2>
+      <p>Python, Pandas, XGBoost, anomaly detection models, Flask API, and healthcare billing datasets.</p>
+
+      <h2>Conclusion</h2>
+      <p>Integrating fraud detection models in billing systems significantly reduced fraudulent activity and enhanced trust in healthcare reimbursements.</p>
+
+     <a href="{{ url_for('casestudies') }}" class="cta-button">← Back to Case Studies</a>
+
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2025 Credit Card Fraud Detection. All rights reserved.
+  </footer>
+
+</body>
+</html>

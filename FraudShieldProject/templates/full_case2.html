@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Phishing Email Scam (2020)</title>
+    <link rel="stylesheet" href="{{url_for('static', filename="cases.css")}}">
+</head>
+<body>
+
+    <header>
+        <h1>The Phishing Email Scam (2020)</h1>
+    </header>
+
+    <div class="case-study-detail">
+        <h3>Overview</h3>
+        <p>In 2020, a sophisticated phishing email campaign targeted a financial institution, tricking employees into revealing login credentials. The email was crafted to appear as a legitimate request from the bank's internal IT department, instructing employees to reset their passwords through a fake portal. One unsuspecting employee entered their credentials, granting hackers unauthorized access to the system. Using these credentials, attackers transferred funds from customer accounts before the breach was detected.</p>
+
+        <h3>Attack Method</h3>
+        <p>The attack followed a typical phishing strategy, leveraging social engineering techniques:
+            <ul>
+                <li>A deceptive email with urgent language and a forged sender address was sent to employees.</li>
+                <li>The email contained a malicious link leading to a fake login page identical to the bank’s actual portal.</li>
+                <li>Once credentials were entered, they were immediately captured by the attackers.</li>
+                <li>Using the stolen credentials, hackers accessed internal systems, bypassed weak security measures, and conducted unauthorized transactions.</li>
+            </ul>
+        </p>
+
+        <h3>Impact</h3>
+        <p>The consequences of the attack were severe:
+            <ul>
+                <li>Millions of dollars were stolen from customer accounts before the attack was identified.</li>
+                <li>Customers experienced financial distress, leading to a surge in fraud complaints.</li>
+                <li>The financial institution faced legal action from affected customers and regulatory scrutiny.</li>
+                <li>Reputational damage caused customers to lose trust, resulting in a decline in business.</li>
+            </ul>
+        </p>
+
+        <h3>Regulatory and Legal Response</h3>
+        <p>Following the breach, financial regulators launched an investigation into the company’s cybersecurity practices. The company faced heavy fines for failing to implement adequate phishing protection measures. Authorities also issued updated guidelines on email security, urging companies to adopt stricter authentication protocols and employee awareness training.</p>
+
+        <h3>Lessons Learned</h3>
+        <p>To mitigate the risk of future phishing attacks, businesses must:
+            <ul>
+                <li>Verify the authenticity of emails before clicking on any links or downloading attachments.</li>
+                <li>Use multi-factor authentication (MFA) to prevent unauthorized access even if credentials are compromised.</li>
+                <li>Train employees regularly to recognize phishing attempts and report suspicious emails.</li>
+                <li>Implement advanced email filtering solutions to block phishing emails before reaching inboxes.</li>
+                <li>Conduct phishing simulation exercises to test employee awareness and response to threats.</li>
+            </ul>
+        </p>
+
+        <h3>What Was Done to Prevent Future Attacks?</h3>
+        <p>After the attack, the financial institution took several steps to enhance cybersecurity:
+            <ul>
+                <li>Enforced company-wide multi-factor authentication (MFA) for all employee accounts.</li>
+                <li>Deployed AI-powered email filtering and threat detection systems to block phishing attempts.</li>
+                <li>Implemented an internal security awareness training program, making phishing simulations mandatory.</li>
+                <li>Strengthened incident response plans to detect and contain breaches more quickly.</li>
+                <li>Collaborated with cybersecurity firms to conduct ongoing penetration testing and system audits.</li>
+            </ul>
+        </p>
+
+        <a href="{{url_for("learnmore")}}">Back to Case Studies</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 FraudShield. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

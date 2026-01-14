@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Insurance Claim Fraud Case Study</title>
+  <link rel="stylesheet" href="{{url_for('static', filename="allfraud.css")}}" />
+</head>
+<body>
+
+  <header>
+    <h1>Insurance Claim Fraud</h1>
+    <p>Detecting fraudulent activities in insurance claims using intelligent systems</p>
+  </header>
+
+  <main class="case-detail">
+    <article>
+      <h2>Background</h2>
+      <p>Insurance fraud is a major challenge, with individuals submitting false or inflated claims. Detecting such fraud is crucial to reduce financial losses and improve service integrity.</p>
+
+      <h2>Objective</h2>
+      <p>The goal was to identify fraudulent claims across health, auto, and property insurance by analyzing historical data and claim patterns.</p>
+
+      <h2>Solution</h2>
+      <p>A machine learning pipeline using XGBoost and decision trees was trained on labeled claim data. Features such as claim frequency, amount, and customer profile were used to classify fraudulent claims.</p>
+
+      <h2>Results</h2>
+      <ul>
+        <li>✅ Detected over 90% of fraudulent claims</li>
+        <li>✅ Reduced claim processing time by 35%</li>
+        <li>✅ Decreased false positives and manual investigations</li>
+        <li>✅ Enhanced customer trust and transparency</li>
+      </ul>
+
+      <h2>Technologies Used</h2>
+      <p>Python, Scikit-learn, XGBoost, Pandas, Flask API, and dashboard tools for claim review.</p>
+
+      <h2>Conclusion</h2>
+      <p>AI-based fraud detection significantly improved insurance operations by automating fraud checks and providing deeper insights into suspicious patterns.</p>
+
+      <a href="{{ url_for('casestudies') }}" class="cta-button">← Back to Case Studies</a>
+
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2025 Credit Card Fraud Detection. All rights reserved.
+  </footer>
+
+</body>
+</html>

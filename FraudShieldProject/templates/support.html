@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Support</title>
+  <link rel="stylesheet" href="{{url_for('static', filename="support.css")}}" />
+  <script src="https://kit.fontawesome.com/a2e0e6ad2f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <section class="support-section">
+    <div class="container">
+      <h1><i class="fas fa-headset"></i> Need Help?</h1>
+      <p class="subtitle">We’re here to support you with any questions or issues regarding fraud detection.</p>
+
+      <div class="support-cards">
+        <div class="card">
+          <i class="fas fa-envelope-open-text"></i>
+          <h3>Email Us</h3>
+          <p>Reach us at <a href="mailto:support@frauddetect.com">support@frauddetect.com</a></p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-info-circle"></i>
+          <h3>Documentation</h3>
+          <p>Explore our <a href="user-guide.html">User Guide</a> for tutorials and help articles.</p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-comments"></i>
+          <h3>Community</h3>
+          <p>Join discussions with other users (coming soon).</p>
+        </div>
+      </div>
+
+      <form class="support-form">
+        <h2>Send Us a Message</h2>
+
+        <div class="input-wrapper">
+          <i class="fas fa-user"></i>
+          <input type="text" placeholder="Your Name" required />
+        </div>
+
+        <div class="input-wrapper">
+          <i class="fas fa-envelope"></i>
+          <input type="email" placeholder="Your Email" required />
+        </div>
+
+        <div class="input-wrapper">
+          <i class="fas fa-comment-dots"></i>
+          <textarea rows="5" placeholder="Describe your issue..." required></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">✅ Your message has been sent!</div>
+
+  <!-- Live Chat Button Placeholder -->
+  <button class="chat-btn" title="Live Chat Coming Soon">
+    <i class="fas fa-comment-dots"></i>
+  </button>
+
+  <!-- Toast Script -->
+  <script>
+    const form = document.querySelector(".support-form");
+    const toast = document.getElementById("toast");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 3000);
+      form.reset();
+    });
+  </script>
+<!-- Live Chat Button -->
+<button class="chat-btn" onclick="toggleChat()">
+    <i class="fas fa-comment-dots"></i>
+  </button>
+  
+  <!-- Chat Popup -->
+  <div class="chat-popup" id="chatPopup">
+    <div class="chat-header">
+      <h4><i class="fas fa-robot"></i> Live Support</h4>
+      <button onclick="toggleChat()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="bot-msg">Hi there! How can we help you?</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Type a message..." />
+      <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+  <script>
+    function toggleChat() {
+      const popup = document.getElementById("chatPopup");
+      popup.style.display = popup.style.display === "flex" ? "none" : "flex";
+    }
+  
+    function sendMessage() {
+      const input = document.getElementById("userInput");
+      const msg = input.value.trim();
+      const chatBody = document.getElementById("chatBody");
+  
+      if (msg) {
+        const userBubble = document.createElement("div");
+        userBubble.className = "user-msg";
+        userBubble.textContent = msg;
+        chatBody.appendChild(userBubble);
+  
+        input.value = "";
+  
+        // Simulate bot reply
+        setTimeout(() => {
+          const botBubble = document.createElement("div");
+          botBubble.className = "bot-msg";
+          botBubble.textContent = "Thanks for reaching out! We’ll respond shortly.";
+          chatBody.appendChild(botBubble);
+          chatBody.scrollTop = chatBody.scrollHeight;
+        }, 700);
+  
+        chatBody.scrollTop = chatBody.scrollHeight;
+      }
+    }
+  </script>
+    
+</body>
+</html>

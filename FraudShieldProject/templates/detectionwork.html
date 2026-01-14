@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Fraud Detection</title>
+    <link rel="stylesheet" href="{{url_for('static', filename="detectionwork.css")}}">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- AOS for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>How Credit Card Fraud Detection Works</h1>
+    </header>
+    
+    <main class="container">
+        <div class="method" data-aos="fade-up">
+            <h2><i class="fas fa-shield-alt"></i> Risk Scoring</h2>
+            <p>Every transaction is assigned a risk score based on factors like amount, location, and user behavior. High-risk scores trigger additional security measures.</p>
+        </div>
+        
+        <div class="method" data-aos="fade-up" data-aos-delay="100">
+            <h2><i class="fas fa-map-marker-alt"></i> IP Analysis</h2>
+            <p>Transactions are examined for unusual IP addresses. Suspicious locations, proxies, or VPN usage can indicate fraudulent activity.</p>
+        </div>
+
+        <div class="method" data-aos="fade-up" data-aos-delay="200">
+            <h2><i class="fas fa-fingerprint"></i> Digital Footprint Verification</h2>
+            <p>Analyzes device information, browser type, and behavioral patterns to detect inconsistencies that may indicate fraud.</p>
+        </div>
+
+        <div class="method" data-aos="fade-up" data-aos-delay="300">
+            <h2><i class="fas fa-tachometer-alt"></i> Velocity Checks</h2>
+            <p>Monitors transaction frequency over a short period. Rapid transactions or multiple small payments can signal fraud attempts.</p>
+        </div>
+    </main>
+
+    <!-- Optional JS if needed -->
+    <script src="detectionwork.js"></script>
+
+    <!-- AOS script -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+</body>
+</html>

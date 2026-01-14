@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Credit Card Skimming Ring</title>
+  <link rel="stylesheet" href="{{url_for('static', filename="allfraud.css")}}" />
+</head>
+<body>
+
+  <header>
+    <h1>Credit Card Skimming Ring</h1>
+    <p>Uncovering organized skimming operations using machine learning and geo-pattern analysis</p>
+  </header>
+
+  <main class="case-detail">
+    <article>
+      <h2>Background</h2>
+      <p>Credit card skimming involves illegal devices placed on ATMs or POS systems to capture card data. Organized crime rings often operate these at scale across cities.</p>
+
+      <h2>Objective</h2>
+      <p>To detect and disrupt coordinated skimming activities by identifying unusual transaction clusters and device-level compromise patterns.</p>
+
+      <h2>Solution</h2>
+      <p>The system used AI models trained on ATM usage logs, device IDs, and location data. Clustering algorithms identified hotspots, while temporal analysis detected compromised periods.</p>
+
+      <h2>Results</h2>
+      <ul>
+        <li>✅ Identified over 120 tampered ATMs across 3 cities</li>
+        <li>✅ Alerted authorities within hours of anomaly detection</li>
+        <li>✅ Prevented over $2 million in fraud losses</li>
+        <li>✅ Strengthened fraud intelligence sharing between banks</li>
+      </ul>
+
+      <h2>Technologies Used</h2>
+      <p>Python, Scikit-learn, DBSCAN clustering, Flask, GPS analysis, and ATM firmware logging systems.</p>
+
+      <h2>Conclusion</h2>
+      <p>AI-powered skimming detection helped authorities and banks proactively respond to threats and reduced customer impact from mass card compromise events.</p>
+
+      <a href="{{ url_for('casestudies') }}" class="cta-button">← Back to Case Studies</a>
+
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2025 Credit Card Fraud Detection. All rights reserved.
+  </footer>
+
+</body>
+</html>

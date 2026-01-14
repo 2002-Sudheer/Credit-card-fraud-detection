@@ -1,0 +1,107 @@
+
+/* ----------- Reset & Base Styles ----------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ----------- Header ----------- */
+header {
+  background-color: #2e3a59;
+  color: white;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ----------- Main Container ----------- */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* ----------- Card Layouts ----------- */
+.technique,
+.tip {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.technique:hover,
+.tip:hover {
+  transform: translateY(-5px);
+}
+
+.technique h2,
+.tip h2 {
+  color: #2e3a59;
+  margin-bottom: 0.5rem;
+}
+
+/* ----------- Footer ----------- */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #2e3a59;
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* ----------- Buttons ----------- */
+.cta-button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #2e3a59;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #3c4b75;
+}
+
+/* ----------- Responsive Design ----------- */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .technique,
+  .tip {
+    padding: 1rem;
+  }
+
+  .cta-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+

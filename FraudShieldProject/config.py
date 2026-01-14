@@ -1,0 +1,5 @@
+DB_HOST = "localhost"
+DB_USER = "root"
+DB_PASSWORD = "Sudheer@123"
+DB_NAME = "frauddetect"
+SECRET_KEY = "your_secret_key"

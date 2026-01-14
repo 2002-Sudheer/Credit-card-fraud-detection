@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraud Detection Quiz</title>
+    <link rel="stylesheet" href="{{url_for('static', filename="quiz_styles.css")}}">
+</head>
+<body>
+
+    <header>
+        <h1>Fraud Detection Quiz</h1>
+        <p>Test your knowledge about fraud detection and prevention!</p>
+    </header>
+
+    <div id="quiz-container">
+        <form id="quiz-form">
+            <!-- Question 1 -->
+            <div class="question">
+                <p>1. What is phishing?</p>
+                <input type="radio" id="q1a" name="q1" value="A">
+                <label for="q1a">A fraudulent attempt to obtain sensitive information through deceptive emails or websites.</label><br>
+                <input type="radio" id="q1b" name="q1" value="B">
+                <label for="q1b">A type of fraud involving a fake ID card.</label><br>
+                <input type="radio" id="q1c" name="q1" value="C">
+                <label for="q1c">A type of scam where fraudulent calls are made to steal personal information.</label><br>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="question">
+                <p>2. Which of the following is a sign of credit card fraud?</p>
+                <input type="radio" id="q2a" name="q2" value="A">
+                <label for="q2a">Frequent unauthorized transactions on your statement.</label><br>
+                <input type="radio" id="q2b" name="q2" value="B">
+                <label for="q2b">A large balance on your credit card.</label><br>
+                <input type="radio" id="q2c" name="q2" value="C">
+                <label for="q2c">Only purchasing items from well-known stores.</label><br>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question">
+                <p>3. What is two-factor authentication (2FA)?</p>
+                <input type="radio" id="q3a" name="q3" value="A">
+                <label for="q3a">A security method that requires only a password to log in.</label><br>
+                <input type="radio" id="q3b" name="q3" value="B">
+                <label for="q3b">A security method that requires two forms of identification, such as a password and a one-time code.</label><br>
+                <input type="radio" id="q3c" name="q3" value="C">
+                <label for="q3c">A system that prevents all fraud by blocking all transactions.</label><br>
+            </div>
+
+            <!-- New Question 4 -->
+            <div class="question">
+                <p>4. What should you do if you suspect credit card fraud?</p>
+                <input type="radio" id="q4a" name="q4" value="A">
+                <label for="q4a">Ignore it and hope it goes away.</label><br>
+                <input type="radio" id="q4b" name="q4" value="B">
+                <label for="q4b">Report it to your bank or card issuer immediately.</label><br>
+                <input type="radio" id="q4c" name="q4" value="C">
+                <label for="q4c">Withdraw all your money from the bank.</label><br>
+            </div>
+
+            <!-- New Question 5 -->
+            <div class="question">
+                <p>5. What is a common way fraudsters steal credit card details?</p>
+                <input type="radio" id="q5a" name="q5" value="A">
+                <label for="q5a">Through secure, encrypted websites.</label><br>
+                <input type="radio" id="q5b" name="q5" value="B">
+                <label for="q5b">By skimming card details at ATMs or gas stations.</label><br>
+                <input type="radio" id="q5c" name="q5" value="C">
+                <label for="q5c">By using only official banking apps.</label><br>
+            </div>
+
+            <!-- New Question 6 -->
+            <div class="question">
+                <p>6. What is a secure way to shop online?</p>
+                <input type="radio" id="q6a" name="q6" value="A">
+                <label for="q6a">Using websites with HTTPS and trusted payment gateways.</label><br>
+                <input type="radio" id="q6b" name="q6" value="B">
+                <label for="q6b">Entering your card details on any website that looks legitimate.</label><br>
+                <input type="radio" id="q6c" name="q6" value="C">
+                <label for="q6c">Always saving your credit card details on public computers.</label><br>
+            </div>
+
+            <!-- New Question 7 -->
+            <div class="question">
+                <p>7. What should you do before clicking on a suspicious email link?</p>
+                <input type="radio" id="q7a" name="q7" value="A">
+                <label for="q7a">Click on it to see where it leads.</label><br>
+                <input type="radio" id="q7b" name="q7" value="B">
+                <label for="q7b">Check the sender's email address and hover over the link to see its destination.</label><br>
+                <input type="radio" id="q7c" name="q7" value="C">
+                <label for="q7c">Forward it to all your contacts.</label><br>
+            </div>
+
+            <!-- New Question 8 -->
+            <div class="question">
+                <p>8. Which of the following is an example of identity theft?</p>
+                <input type="radio" id="q8a" name="q8" value="A">
+                <label for="q8a">Using your own credit card to make a purchase.</label><br>
+                <input type="radio" id="q8b" name="q8" value="B">
+                <label for="q8b">Someone using your personal information to open accounts in your name.</label><br>
+                <input type="radio" id="q8c" name="q8" value="C">
+                <label for="q8c">Checking your own bank statements.</label><br>
+            </div>
+
+            <button type="button" onclick="submitQuiz()">Submit</button>
+        </form>
+    </div>
+
+    <div id="result-container" style="display:none;">
+        <h2>Quiz Results</h2>
+        <p id="score">Your score: </p>
+        <button onclick="location.reload()">Try Again</button>
+    </div>
+
+    <footer>
+        <p>© 2025 Fraud Detection Team</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='quiz.js') }}"></script>
+
+</body>
+</html>

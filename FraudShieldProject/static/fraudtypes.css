@@ -1,0 +1,92 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body and Page Background */
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: #1f3b57;
+    color: #fff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+/* Container */
+.fraud-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 1rem;
+}
+
+/* Each Item Card */
+.fraud-item {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fraud-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+.fraud-item h2 {
+    font-size: 1.5rem;
+    color: #1f3b57;
+    margin-bottom: 10px;
+}
+
+.fraud-item h3 {
+    font-size: 1.2rem;
+    color: #2c7be5;
+    margin-top: 15px;
+}
+
+/* Paragraph and List */
+.fraud-item p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.fraud-item ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.fraud-item li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #777;
+}

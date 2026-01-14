@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E-Commerce Payment Fraud Case Study</title>
+  <link rel="stylesheet" href="{{url_for('static', filename="allfraud.css")}}" />
+</head>
+<body>
+
+  <header>
+    <h1>E-Commerce Payment Fraud</h1>
+    <p>How machine learning reduced fraud in online transactions</p>
+  </header>
+
+  <main class="case-detail">
+    <article>
+      <h2>Background</h2>
+      <p>Online retailers face growing challenges with fraudulent transactions, especially during high-traffic sales events. Manual checks are ineffective at scale and too slow for real-time responses.</p>
+
+      <h2>Objective</h2>
+      <p>The goal was to build a fraud detection system that could identify suspicious transactions before payment processing, without disrupting genuine users.</p>
+
+      <h2>Solution</h2>
+      <p>The company implemented a Random Forest machine learning model trained on historical transaction data. Features included transaction amount, time, location, user device, and purchase history.</p>
+
+      <h2>Results</h2>
+      <ul>
+        <li>✅ Fraudulent transactions reduced by 70%</li>
+        <li>✅ False positives reduced by 40%</li>
+        <li>✅ Real-time detection under 300ms</li>
+        <li>✅ Improved customer trust and satisfaction</li>
+      </ul>
+
+      <h2>Technologies Used</h2>
+      <p>Python, Scikit-learn, Flask API, PostgreSQL, and integration with the retailer’s payment gateway.</p>
+
+      <h2>Conclusion</h2>
+      <p>This case shows how combining historical data and machine learning can provide effective fraud detection in e-commerce. The system scaled well during peak shopping seasons and served as a foundation for broader AI adoption.</p>
+
+      <a href="{{ url_for('casestudies') }}" class="cta-button">← Back to Case Studies</a>
+
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2025 Credit Card Fraud Detection. All rights reserved.
+  </footer>
+
+</body>
+</html>

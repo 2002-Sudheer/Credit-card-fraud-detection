@@ -1,0 +1,303 @@
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #e3ecf7, #f7faff);
+    color: #2e3a59;
+  }
+  
+  /* Layout */
+  .support-section {
+    padding: 4rem 2rem;
+  }
+  
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #1d2b4f;
+    margin-bottom: 0.5rem;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+    color: #5f6b85;
+    margin-bottom: 3rem;
+  }
+  
+  /* Support Cards */
+  .support-cards {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 2rem;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card i {
+    font-size: 2.8rem;
+    color: #1d2b4f;
+    margin-bottom: 1rem;
+  }
+  
+  .card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .card p {
+    font-size: 1rem;
+    color: #444;
+  }
+  
+  .card a {
+    color: #3b6ff5;
+    text-decoration: none;
+  }
+  
+  /* Form */
+  .support-form {
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: left;
+  }
+  
+  .support-form h2 {
+    font-size: 1.8rem;
+    color: #1d2b4f;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .input-wrapper {
+    position: relative;
+    margin-bottom: 1.5rem;
+  }
+  
+  .input-wrapper input,
+  .input-wrapper textarea {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    border: 1px solid #ccd5e1;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  
+  .input-wrapper i {
+    position: absolute;
+    top: 50%;
+    left: 1rem;
+    transform: translateY(-50%);
+    color: #3b6ff5;
+    font-size: 1.1rem;
+  }
+  
+  .input-wrapper input:focus,
+  .input-wrapper textarea:focus {
+    border-color: #3b6ff5;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 111, 245, 0.15);
+  }
+  
+  .support-form button {
+    width: 100%;
+    padding: 1rem;
+    background: #3b6ff5;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .support-form button:hover {
+    background: #2e55d4;
+  }
+  
+  /* Toast Notification */
+  .toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #2e3a59;
+    color: #fff;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s ease;
+    z-index: 1000;
+  }
+  
+  .toast.show {
+    opacity: 1;
+    transform: translateY(-10px);
+    pointer-events: auto;
+  }
+  
+  /* Live Chat Button */
+  .chat-btn {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background: #3b6ff5;
+    color: #fff;
+    padding: 1rem 1.2rem;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease;
+    z-index: 999;
+  }
+  
+  .chat-btn:hover {
+    background: #2e55d4;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .support-cards {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .card {
+      width: 90%;
+    }
+  
+    .support-form {
+      padding: 2rem 1.5rem;
+    }
+  }
+/* Chat Button (already exists, but keeping for context) */
+.chat-btn {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background: #3b6ff5;
+    color: white;
+    border: none;
+    padding: 1rem 1.2rem;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    cursor: pointer;
+    z-index: 999;
+  }
+  
+  /* Chat Popup */
+  .chat-popup {
+    position: fixed;
+    bottom: 100px;
+    left: 30px;
+    width: 300px;
+    max-height: 400px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1000;
+  }
+  
+  .chat-header {
+    background: #3b6ff5;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .chat-header button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+  
+  .chat-body {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    font-size: 0.95rem;
+    background: #f7f9fc;
+  }
+  
+  .chat-input {
+    display: flex;
+    border-top: 1px solid #ddd;
+  }
+  
+  .chat-input input {
+    flex: 1;
+    border: none;
+    padding: 0.8rem;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  .chat-input button {
+    background: #3b6ff5;
+    color: white;
+    border: none;
+    padding: 0.8rem 1rem;
+    cursor: pointer;
+  }
+  
+  .user-msg, .bot-msg {
+    margin-bottom: 0.5rem;
+    padding: 0.6rem 1rem;
+    border-radius: 15px;
+    max-width: 80%;
+  }
+  
+  .user-msg {
+    background: #d6e3ff;
+    align-self: flex-end;
+    margin-left: auto;
+  }
+  
+  .bot-msg {
+    background: #edf2fa;
+    align-self: flex-start;
+  }
+    

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fraud Detection Case Studies</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='casestudies.css') }}" />
+</head>
+<body>
+
+  <header>
+    <h1>Fraud Detection Case Studies</h1>
+    <p>Real-world examples of fraud detection using machine learning and AI</p>
+  </header>
+
+  <main>
+    <section class="case-studies">
+
+      <div class="case">
+        <h2>1. E-Commerce Payment Fraud</h2>
+        <p>An online retailer used Random Forest algorithms to detect fraudulent payments in real-time, reducing chargebacks by 70%.</p>
+        <a href="{{ url_for('ecommerce_fraud') }}" class="cta-button">Read More</a>
+      </div>
+
+      <div class="case">
+        <h2>2. Banking Transaction Fraud</h2>
+        <p>A major bank implemented deep learning (LSTM networks) to flag suspicious behavior patterns in customer transactions.</p>
+        <a href="{{ url_for('banking_fraud') }}" class="cta-button">Read More</a>
+      </div>
+
+      <div class="case">
+        <h2>3. Insurance Claim Fraud</h2>
+        <p>Using anomaly detection, an insurance company identified forged documents and exaggerated claims with 90% accuracy.</p>
+        <a href="{{ url_for('insurance_fraud') }}" class="cta-button">Read More</a>
+      </div>
+
+      <div class="case">
+        <h2>4. Credit Card Skimming Ring</h2>
+        <p>Law enforcement collaborated with financial institutions using predictive analytics to uncover and shut down a large skimming network.</p>
+        <a href="{{ url_for('skimming_ring') }}" class="cta-button">Read More</a>
+      </div>
+
+      <div class="case">
+        <h2>5. Telecom Subscription Fraud</h2>
+        <p>A telecom company leveraged AI to detect fake identities during SIM registration, preventing subscription fraud at scale.</p>
+        <a href="{{ url_for('telecom_fraud') }}" class="cta-button">Read More</a>
+      </div>
+
+      <div class="case">
+        <h2>6. Healthcare Billing Fraud</h2>
+        <p>Healthcare providers utilized machine learning models to analyze billing records and flag unusual activity and coding errors.</p>
+        <a href="{{ url_for('healthcare_fraud') }}" class="cta-button">Read More</a>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Credit Card Fraud Detection. All rights reserved.
+  </footer>
+
+</body>
+</html>
+

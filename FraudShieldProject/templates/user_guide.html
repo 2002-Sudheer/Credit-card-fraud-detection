@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Guide</title>
+ <link rel="stylesheet" href="{{ url_for('static', filename='user_guide.css') }}" />
+
+
+  <script src="https://kit.fontawesome.com/a2e0e6ad2f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open"></i> Guide</h2>
+      <input type="text" id="searchInput" placeholder="Search..." />
+      <nav id="scrollspy">
+        <a href="#intro">Introduction</a>
+        <a href="#navigation">Navigation</a>
+        <a href="#using">Using Detection Tool</a>
+        <a href="#results">Understanding Results</a>
+        <a href="#tips">Best Practices</a>
+        <a href="#faq">FAQs</a>
+        <a href="#support">Support</a>
+      </nav>
+    </aside>
+
+    <main class="content" id="guideContent">
+      <section id="intro">
+        <h2>1. Introduction</h2>
+        <p>This user guide helps you navigate the Credit Card Fraud Detection System.</p>
+      </section>
+
+      <section id="navigation">
+        <h2>2. Navigation</h2>
+        <ul>
+          <li><strong>Home:</strong> Overview</li>
+          <li><strong>Detection Tool:</strong> Analyze transactions</li>
+          <li><strong>Case Studies:</strong> Examples of fraud</li>
+          <li><strong>Tips:</strong> Prevent fraud</li>
+        </ul>
+      </section>
+
+      <section id="using">
+        <h2>3. Using Detection Tool</h2>
+        <ol>
+          <li>Go to "Detection Tool"</li>
+          <li>Enter transaction details</li>
+          <li>Click <strong>Detect</strong></li>
+          <li>View the prediction</li>
+        </ol>
+      </section>
+
+      <section id="results">
+        <h2>4. Understanding Results</h2>
+        <p>The system returns either “Fraudulent” or “Genuine” with a confidence score.</p>
+      </section>
+
+      <section id="tips">
+        <h2>5. Best Practices</h2>
+        <ul>
+          <li>Verify all input details</li>
+          <li>Use for batch or single transactions</li>
+        </ul>
+      </section>
+
+      <section id="faq">
+        <h2>6. FAQs</h2>
+
+        <div class="faq-item">
+          <button class="faq-question"><i class="fas fa-question-circle"></i> What data is required?</button>
+          <div class="faq-answer">Transaction amount, merchant ID, time, etc.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question"><i class="fas fa-question-circle"></i> Can I upload multiple transactions?</button>
+          <div class="faq-answer">Yes, batch uploads are supported in .csv format.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question"><i class="fas fa-question-circle"></i> Is my data stored?</button>
+          <div class="faq-answer">No, all input is analyzed in real-time and not stored.</div>
+        </div>
+      </section>
+
+      <section id="support">
+        <h2>7. Support</h2>
+        <p>Need help? Email <a href="mailto:support@frauddetect.com">support@frauddetect.com</a> or visit the Contact page.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='user_guide.js') }}"></script>
+
+</body>
+</html>
